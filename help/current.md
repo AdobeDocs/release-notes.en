@@ -161,6 +161,8 @@ New articles and updates to existing articles for [!DNL Experience Platform].
 | June 2026 | [SFTP destination connection fails in Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-33771) | New article | Learn about the solutions to the issue when the SFTP destination connection fails in Adobe Experience Platform even when all required IP addresses are allow-listed and the credentials are correct because the SFTP server supports only outdated SSH key exchange algorithms that are incompatible with the validator. |
 -->
 
+[Top](#top)
+
 ### [!DNL Adobe Real-Time CDP] videos and support articles {#tutorials-rtcdp}
 
 For new features and fixes, see the [[!DNL Experience Platform] release notes](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest){target="_blank"}, which also cover [!DNL Real-Time CDP].
@@ -234,6 +236,8 @@ New articles and updates to existing articles for [!DNL Customer Journey Analyti
 [!DNL Marketing Campaign Analytics] is built on [!DNL Adobe Experience Platform] and measures campaign performance and helps optimize marketing planning across paid, earned, and owned channels. For new features and fixes, see the [[!DNL Marketing Campaign Analytics] release notes](https://experienceleague.adobe.com/en/docs/marketing-campaign-analytics/using/releases/latest){target="_blank"}.
 
 * [Marketing Campaign Analytics documentation](https://experienceleague.adobe.com/en/docs/marketing-campaign-analytics/using/overview){target="_blank"} to find product overviews, how-to guides, and release information.
+
+[Top](#top)
 
 ### [!DNL Adobe Experience Manager] videos and support articles {#tutorials-aem}
 
@@ -800,6 +804,8 @@ New articles and updates to existing articles for [!DNL Experience Manager].
 | November 2026 | [Assets remain in pre-processing when duplicate Dynamic Media configurations exist in AEM](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-46772) | New article | Learn about the solutions to the issue when assets in AEM Assets as a Cloud Service remain in the `pre-processing` state, even after reprocessing, and the Dynamic Media [!UICONTROL General Settings] page displays *Failed to fetch data*. |
 | November 2026 | [HTTP *403 Forbidden* and indefinite loading in Adobe Experience Manager Cloud Manager sandbox program](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-44205) | New article | Learn about the solutions to the issue when users, including administrators, see an indefinite loading spinner and a *403 Forbidden* error when they access a Cloud Manager Sandbox Program. |
 
+[Top](#top)
+
 ### [!DNL Adobe Commerce] videos and support articles {#tutorials-commerce}
 
 For new features and fixes, see the [[!DNL Adobe Commerce] as a Cloud Service release notes](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes){target="_blank"} or the [release notes for [!DNL Adobe Commerce] and [!DNL Magento Open Source]](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/adobe-commerce/overview){target="_blank"}.
@@ -859,6 +865,8 @@ New articles and updates to existing articles for [!DNL Campaign].
 | Published | Name | Type | Description |
 | --------- | ---- | ---- | ----------- |
 | November 2026 | [Mirror pages are inaccessible for canceled or stopped deliveries](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-52534) | New article | Learn about the solutions to the issue when mirror pages for certain email deliveries in Adobe Campaign v8 aren't displayed, the affected delivery has a *Canceled* or *Stopped* status, and the delivery resources required to render the mirror page are no longer available. |
+
+[Top](#top)
 
 ### [!DNL Adobe Journey Optimizer] videos and support articles {#tutorials-ajo}
 
@@ -944,6 +952,8 @@ New [!DNL Workfront] tutorials and events on Experience League.
 | December 2026 | [Establish dependencies with cross-project predecessors](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-cross-project-predecessors.html?lang=en){target="_blank"} | Video | Learn how to create and track cross-project predecessors in [!DNL Workfront], using the Gantt chart, portfolio views, task views, and reports to follow dependencies. |
 | November 2026 | [Master project tracking with baselines, snapshots, and automated reports](https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/baselines-snapshots-and-automated-reports){target="_blank"} | Video | Learn three ways to track historical task data in [!DNL Workfront]: baselines, snapshots, and automated task-report emails. |
 | November 2026 | [Master duration types and task constraints](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-and-manage-duration-types-and-task-constraints.html?lang=en){target="_blank"} | Video | Learn about duration types and task constraints, and how to set them up properly in your projects. |
+
+[Top](#top)
 
 <!--
 #### New [!DNL Workfront] support knowledge base
