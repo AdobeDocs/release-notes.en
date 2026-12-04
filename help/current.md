@@ -201,6 +201,8 @@ New articles and updates to existing articles for [!DNL Analytics].
 
 For new features and fixes, see the [[!DNL Customer Journey Analytics] release notes](https://experienceleague.adobe.com/en/docs/analytics-platform/using/releases/latest?lang=en#releases){target="_blank"}.
 
+Find [video tutorials](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/overview) for Customer Journey Analytics.
+
 <!-- 
 #### New [!DNL Customer Journey Analytics] tutorials
 
