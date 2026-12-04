@@ -20,9 +20,11 @@ This page helps you find the latest:
 
 ## Events {#events}
 
-| Applications | Event | Description | Date | Registration |
-| ---------- | ---------- | ---------- | ---------- | ---------- |
-| [!DNL Adobe Experience Platform], [!DNL Real-Time CDP], [!DNL Adobe Journey Optimizer] | _Experience League LIVE_ | Scale faster, evolve flexibly: Meet Adobe Experience Platform Growth Credits. | December 2 @ 8:30 AM PT | [Register](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} |
+| Event | Description | Location |
+| ---------- | ---------- | ---------- |
+| _Upcoming events_ | Find upcoming events that you want to attend. | [Browse](https://experienceleague.adobe.com/en/events#sortCriteria=%40el_event_start_time%20ascending&f-el_contenttype=Event%7CUpcoming%20Event){target="_blank"} |
+| _On-demand events_ | View previous events that you might have missed. | [Browse](https://experienceleague.adobe.com/en/events#sortCriteria=date%20descending&f-el_contenttype=Event%7COn%20Demand%20Event){target="_blank"} |
+| _Adobe Summit 2027_ | March 23 - 25: Join marketers, creatives and technologists for three days of keynotes, hands-on labs and breakout sessions on building AI-powered customer experiences across Adobe Experience Cloud. | [Register](https://summit.adobe.com/na/){target="_blank"} |
 
 To find and register for events, visit [Experience League Events](https://experienceleague.adobe.com/en/events).
 
