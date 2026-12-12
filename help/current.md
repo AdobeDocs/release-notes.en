@@ -18,7 +18,7 @@ To find and register for events, visit [Experience League Events](https://experi
 
 >[!TIP]
 >
->**Priority Product Update:** To receive a monthly email about new [!DNL CX Enterprise] features and updates to this page, enable **[!UICONTROL Priority Product Update]** on the [[!UICONTROL Newsletters]](https://account.adobe.com/magazines) page.
+>**Priority Product Update:** To receive a monthly email about updates to this page, sign in to [CX Enterprise](https://account.adobe.com/magazines), then enable **[!UICONTROL Priority Product Update]** on the **[!UICONTROL Newsletters]** page.
 
 ## [!DNL CX Enterprise] release notes round-up{#application-release-notes}
 
