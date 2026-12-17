@@ -3,7 +3,7 @@ title: Central Release Notes
 description: Find links to Experience Cloud application release notes. View new tutorial videos, read Support articles, and locate self-help resources on Experience League. 
 doc-type: release notes
 last-update: December 2026
-last-substantial-update: 2026-12-16
+last-substantial-update: 2026-12-17
 author: mfrei
 mini-toc-levels: 2
 ---
@@ -11,7 +11,7 @@ mini-toc-levels: 2
 
 This page helps you find the latest:
 
-* [Release notes](#application-release-notes) - a round-up of all [!DNL CX Enterprise] applications (updated **December 16, 2026**)
+* [Release notes](#application-release-notes) - a round-up of all [!DNL CX Enterprise] applications (updated **December 17, 2026**)
 * [Latest videos and support articles](#articles) by application
 
 To find and register for events, visit [Experience League Events](https://experienceleague.adobe.com/en/events).
@@ -26,10 +26,11 @@ The following table is refreshed often. It shows CX Enterprise feature updates b
 
 **Important:** This table is not intended to be a complete source of release information. Some applications release weekly. Check each application's release notes page often for complete release details.
 
-Last update: **December 16, 2026**
+Last update: **December 17, 2026**
 
 | Release date | Application | Release notes URL | What's new |
 | ------------- | ------------- | ------------- | ------------- |
+| December 15, 2026 | **[!DNL Adobe Analytics]** | [[!DNL Analytics] release notes](https://experienceleague.adobe.com/en/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>**DMA data in data feeds:** beginning March 31, 2027, `geo_dma` and `m_geo_dma` remain in data feed files but are populated only for organizations with a Nielsen licensing agreement; otherwise, they contain empty strings (December 15)</li></ul>[Tutorials and support articles](#tutorials-analytics) |
 | December 14, 2026 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion release activity](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>Acrobat Analyzer connector for extracting values and checking document-processing status</li><li>OAuth 2.0 authorization-code connection for Veeva Vault</li><li>GitHub Copilot Agent connector</li><li>Scenario Designer settings, personal layouts, favorites, and canvas notes</li></ul>[Tutorials and support articles](#tutorials-workfront) |
 | December 11, 2026 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] release notes](https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2:** [Actionable priorities](https://experienceleague.adobe.com/en/docs/target/using/activities/actionable-priorities): centralize account decisions, live-test actions, high-traffic locations, unused personalization capabilities, and unused audiences (December 11)</li><li>**26.12.2:** AI Insights activity-status banners show test, recommendation, and warning status for eligible manual A/B activities (December 11)</li><li>**26.12.2:** improved Recommendations feed-upload diagnostics, including a test connection, failed-item reasons, upload history, and [!DNL Coworker] help (December 11)</li><li>**26.12.2:** fixed segment details overlapping in the side panel of automated segment reports (December 11)</li><li>**26.12.1:** Ask [!DNL Coworker] menu on each audience in the Audiences library and each code offer in the Offers library</li><li>**26.11.1:** [!DNL Coworker] entry points in the Activities list: a Review my live tests button and an Ask [!DNL Coworker] menu on each activity</li></ul>[Tutorials and support articles](#tutorials-target) |
 | December 10, 2026 | **[!DNL Adobe Experience Manager] as a Cloud Service** | [Current Release Notes for Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>**2026.12.0:** the AEM Content Advisor browser extension becomes generally available for inserting assets and Dynamic Media renditions across supported authoring applications</li><li>**2026.12.0:** [!DNL CX Enterprise Coworker] can investigate publishing and replication failures and recommend corrective actions</li><li>**Assets:** AI-powered Digital Rights Management is in Limited Availability for selected North American customers; background removal becomes available through a beta Coworker skill</li><li>**Forms:** natural-language Interactive Communications authoring; authors can create XDP templates and fragments in Forms Manager and edit them in the Interactive Communications Editor</li><li>**Foundation:** Java 25 support, additional Adobe-managed CDN IP addresses, OpenTelemetry for APM, and updates to CDN log forwarding and deprecated Java APIs</li></ul>[Tutorials and support articles](#tutorials-aem) |
